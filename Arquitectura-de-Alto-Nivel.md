@@ -1,8 +1,9 @@
 # Arquitectura de Alto Nivel
 
 ## Descripción General
+
 <a href="https://github.com/user-attachments/assets/2b284c77-217e-4368-a58f-f62d72c21c4b" target="_blank">
-  <img width="519" height="236" alt="DAR"
+  <img width="779" height="354" alt="DAR"
        src="https://github.com/user-attachments/assets/2b284c77-217e-4368-a58f-f62d72c21c4b" />
 </a>
 La arquitectura presentada integra tres entornos principales:
