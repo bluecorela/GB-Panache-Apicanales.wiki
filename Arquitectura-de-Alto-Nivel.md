@@ -2,7 +2,8 @@
 
 ## Descripción General
 
-<a href="https://github.com/user-attachments/assets/2b284c77-217e-4368-a58f-f62d72c21c4b" target="_blank">
+<a href="https://github.com/user-attachments/assets/2b284c77-217e-4368-a58f-f62d72c21c4b"
+   target="_blank" rel="noopener noreferrer">
   <img width="779" height="354" alt="DAR"
        src="https://github.com/user-attachments/assets/2b284c77-217e-4368-a58f-f62d72c21c4b" />
 </a>
