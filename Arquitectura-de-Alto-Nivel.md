@@ -6,6 +6,7 @@
   <img width="779" height="354" alt="DAR"
        src="https://github.com/user-attachments/assets/2b284c77-217e-4368-a58f-f62d72c21c4b" />
 </a>
+<br>
 La arquitectura presentada integra tres entornos principales:
 
 - **On-Premises (WOMAC Data Center)**
