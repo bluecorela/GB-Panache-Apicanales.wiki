@@ -94,99 +94,97 @@ graph TB
     style S fill:#f0e1ff,stroke:#333,stroke-width:2px,color:#000
     style T fill:#f0e1ff,stroke:#333,stroke-width:2px,color:#000
 ```
-## Pantallas de Usuario
+1. ## Pantallas de Usuario
 
-### Pantalla de Login
-Permite al usuario autenticarse enviando credenciales al backend.
+- ### Pantalla de Login  
+  Permite al usuario autenticarse enviando credenciales al backend.
 
-### Pantalla de Registro
-Permite crear nuevas cuentas de usuario.
+- ### Pantalla de Registro  
+  Permite crear nuevas cuentas de usuario.
 
-### Dashboard Principal
-Vista inicial luego de iniciar sesión con información general.
+- ### Dashboard Principal  
+  Vista inicial luego de iniciar sesión con información general.
 
-### Pantalla de Perfil
-Permite ver y editar datos personales.
+- ### Pantalla de Perfil  
+  Permite ver y editar datos personales.
 
-### Catálogo de Productos
-Muestra el listado completo de productos disponibles.
+- ### Catálogo de Productos  
+  Muestra el listado completo de productos disponibles.
 
-### Detalle de Producto
-Presenta la información detallada de un producto.
+- ### Detalle de Producto  
+  Presenta la información detallada de un producto.
 
-### Carrito de Compras
-Gestiona los productos seleccionados para compra.
+- ### Carrito de Compras  
+  Gestiona los productos seleccionados para compra.
 
-### Proceso de Pago
-Flujo para confirmar la orden y ejecutar el pago.
+- ### Proceso de Pago  
+  Flujo para confirmar la orden y ejecutar el pago.
 
-### Historial de Pedidos
-Muestra las compras realizadas anteriormente.
+- ### Historial de Pedidos  
+  Muestra las compras realizadas anteriormente.
 
-### Configuración
-Permite ajustar preferencias del usuario.
-
----
-
-## Capa de Presentación
-
-### Load Balancer
-Distribuye las solicitudes entre servidores web.
-
-### Servidor Web / Nginx
-Sirve el frontend y reenvía peticiones al API Gateway.
+- ### Configuración  
+  Permite ajustar preferencias del usuario.
 
 ---
 
-## Capa de Aplicación
+2. ## Capa de Presentación
 
-### API Gateway
-Punto central de entrada a los microservicios.
+- ### Load Balancer  
+  Distribuye las solicitudes entre servidores web.
 
-### Servicio de Autenticación
-Maneja login, tokens y sesiones.
-
-### Servicio de Usuarios
-Administra perfiles y datos personales.
-
-### Servicio de Productos
-Gestiona catálogo e inventario.
-
-### Servicio de Pagos
-Orquesta el proceso de pago.
+- ### Servidor Web / Nginx  
+  Sirve el frontend y reenvía peticiones al API Gateway.
 
 ---
 
-## Capa de Datos
+3. ## Capa de Aplicación
 
-### PostgreSQL
-Base de datos principal.
+- ### API Gateway  
+  Punto central de entrada a los microservicios.
 
-### Redis
-Cache de datos frecuentes y sesiones.
+- ### Servicio de Autenticación  
+  Maneja login, tokens y sesiones.
 
-### MongoDB
-Datos flexibles del catálogo.
+- ### Servicio de Usuarios  
+  Administra perfiles y datos personales.
 
----
+- ### Servicio de Productos  
+  Gestiona catálogo e inventario.
 
-## Servicios Externos
-
-### Stripe
-Procesamiento de pagos.
-
-### SendGrid
-Envío de correos.
-
-### AWS S3
-Almacenamiento de archivos.
+- ### Servicio de Pagos  
+  Orquesta el proceso de pago.
 
 ---
 
-## Flujo General
+4. ## Capa de Datos
+
+- ### PostgreSQL  
+  Base de datos principal.
+
+- ### Redis  
+  Cache de datos frecuentes y sesiones.
+
+- ### MongoDB  
+  Datos flexibles del catálogo.
+
+---
+
+5. ## Servicios Externos
+
+- ### Stripe  
+  Procesamiento de pagos.
+
+- ### SendGrid  
+  Envío de correos.
+
+- ### AWS S3  
+  Almacenamiento de archivos.
+
+---
+
+6. ## Flujo General
 
 - El usuario interactúa con las pantallas.  
 - Las solicitudes pasan por el Load Balancer y Nginx.  
-- El API Gateway dirige la petición al servicio adecuado.  
-- Los servicios consultan bases de datos, cache o servicios externos.  
-- La respuesta vuelve al usuario por el mismo flujo inverso.
+- El API Gateway dirige la petición al servicio adecuado.
