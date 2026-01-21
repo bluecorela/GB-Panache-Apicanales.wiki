@@ -2,18 +2,7 @@
 
 ## Descripción General
 
-<a href="https://github.com/user-attachments/assets/2b284c77-217e-4368-a58f-f62d72c21c4b"
-   style="
-     display:inline-block;
-     padding:10px 16px;
-     background:#2563eb;
-     color:white;
-     text-decoration:none;
-     border-radius:6px;
-     font-weight:600;
-   ">
-  🔍 Ver imagen en pantalla completa
-</a>
+[🔍 Ver imagen en pantalla completa](https://github.com/user-attachments/assets/2b284c77-217e-4368-a58f-f62d72c21c4b)
 
 <br>
 <br>
