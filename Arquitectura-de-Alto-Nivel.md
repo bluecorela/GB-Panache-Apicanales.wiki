@@ -134,3 +134,21 @@ Contiene:
 - Escalabilidad por contenedores  
 - Separación de ambientes (PROD, DEV, TEST)  
 - Monitoreo y trazabilidad completa  
+
+---
+
+## Decisiones de Arquitectura
+
+ADR-004 – Microservicios en Contenedores (AWS Fargate)
+
+Contexto:
+Los servicios digitales requieren despliegues rápidos y escalables.
+
+Decisión:
+Ejecutar microservicios en:
+
+AWS Fargate
+
+Contenedores gestionados
+
+ECR como registry
