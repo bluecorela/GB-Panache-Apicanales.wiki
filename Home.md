@@ -7,7 +7,7 @@ La wiki se divide en **tres grandes secciones obligatorias**.
 
 ---
 
-## 1. **Vista General**
+## 1. **Vista Lógica**
 
 Esta sección explica el proyecto desde una perspectiva global y de negocio-técnico.
 
