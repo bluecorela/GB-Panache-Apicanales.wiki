@@ -1,4 +1,4 @@
-![Logo Wiki](https://TU-URL-DEL-LOGO/logo.png)
+![Logo Wiki](https://github.com/user-attachments/assets/9b67888a-cab3-43a8-911d-53a0be1496bc)
 
 # Proyecto de Prueba
 
