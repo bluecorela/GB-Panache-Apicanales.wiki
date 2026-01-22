@@ -13,22 +13,14 @@
   - [Herramientas](Herramientas)
   - [Estándares y Convenciones](Estandares-y-Convenciones)
 
-- **Procesos**
-  - [Flujos Principales](Flujos-Principales)
-  - [Diagramas de Secuencia](Diagramas-de-Secuencia)
-  - [Manejo de Incidentes](Manejo-de-Incidentes)
+- **Vista de Procesos**
+  - [Flujo de Catalogos](Flujo-de-Catalogos)
+  - [Flujo de Subcatalogos](Flujo-de-Subcatalogos)
 
 - **API**
   - [API Reference (stable)](API-Reference-Stable)
   - [API Reference (main)](API-Reference-Main)
 
-- **Glosario**
-  - [Glossary](Glossary)
-
 - **Contribución**
   - [Contributor Guide](Contributor-Guide)
-  - [Code of Conduct](Code-of-Conduct)
-
-- **Soporte**
-  - [Chat / Contacto](Chat)
-  - [Documentos de Diseño](Design-Documents)
+ 
