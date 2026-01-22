@@ -1,4 +1,3 @@
-# Diagrama de Componentes
 
 Este documento describe la arquitectura del sistema a nivel de componentes, mostrando las capas, servicios y dependencias principales.
 
