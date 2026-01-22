@@ -4,8 +4,7 @@
 
 - **Inicio**
   - [Home]()
-- **Arquitectura**
-  - [Vista General](Vista-General)
+- **Vista Lógica**
   - [Diagrama de Arquitectura Alto Nivel](Arquitectura-de-Alto-Nivel)
   - [Diagrama de Componentes](Diagrama-de-Componentes)
   - [Capa de Seguridad](Capa-de-Seguridad)
