@@ -1,4 +1,3 @@
-# Arquitectura de Alto Nivel
 
 ## Descripción General
 
