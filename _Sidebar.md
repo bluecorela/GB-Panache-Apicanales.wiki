@@ -13,14 +13,14 @@
   - [Herramientas](Herramientas)
   - [Estándares y Convenciones](Estandares-y-Convenciones)
 
-- **Vista de Procesos**
+- **3. Vista de Procesos**
   - [Flujo de Catalogos](Flujo-de-Catalogos)
   - [Flujo de Subcatalogos](Flujo-de-Subcatalogos)
 
-- **API**
+- **4. API**
   - [API Reference (stable)](API-Reference-Stable)
   - [API Reference (main)](API-Reference-Main)
 
-- **Contribución**
+- **5. Contribución**
   - [Contributor Guide](Contributor-Guide)
  
