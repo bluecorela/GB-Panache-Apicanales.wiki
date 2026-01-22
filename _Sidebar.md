@@ -1,14 +1,14 @@
 ![Logo Wiki](https://TU-URL-DEL-LOGO/logo.png)
 
-# Mi Wiki
+# Proyecto de Prueba
 
 - **Inicio**
-  - [Home](Home)
+  - [Home](wiki)
   - [Roadmap](Roadmap)
 
 - **Arquitectura**
   - [Vista General](Vista-General)
-  - [Diagrama de Arquitectura Alto Nivel](Diagrama-Alto-Nivel)
+  - [Diagrama de Arquitectura Alto Nivel](Arquitectura-de-Alto-Nivel)
   - [Diagrama de Componentes](Diagrama-de-Componentes)
   - [Capa de Seguridad](Capa-de-Seguridad)
 
