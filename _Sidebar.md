@@ -4,12 +4,11 @@
 
 - **Inicio**
   - [Home]()
-- **Vista Lógica**
+- **1. Vista Lógica**
   - [Diagrama de Arquitectura Alto Nivel](Arquitectura-de-Alto-Nivel)
   - [Diagrama de Componentes](Diagrama-de-Componentes)
-  - [Capa de Seguridad](Capa-de-Seguridad)
 
-- **Desarrollo**
+- **2. Vista de Desarrollo**
   - [Guía de Setup](Guia-de-Setup)
   - [Estructura de Carpetas](Estructura-de-Carpetas)
   - [Herramientas](Herramientas)
