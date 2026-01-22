@@ -9,7 +9,6 @@
   - [Diagrama de Componentes](Diagrama-de-Componentes)
 
 - **2. Vista de Desarrollo**
-  - [Guía de Setup](Guia-de-Setup)
   - [Estructura de Carpetas](Estructura-de-Carpetas)
   - [Herramientas](Herramientas)
   - [Estándares y Convenciones](Estandares-y-Convenciones)
