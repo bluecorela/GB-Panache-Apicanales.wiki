@@ -3,9 +3,7 @@
 # Proyecto de Prueba
 
 - **Inicio**
-  - [Home](wiki)
-  - [Roadmap](Roadmap)
-
+  - [Home]()
 - **Arquitectura**
   - [Vista General](Vista-General)
   - [Diagrama de Arquitectura Alto Nivel](Arquitectura-de-Alto-Nivel)
