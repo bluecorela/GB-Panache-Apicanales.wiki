@@ -1,7 +1,6 @@
-![Logo Wiki](https://github.com/user-attachments/assets/9b67888a-cab3-43a8-911d-53a0be1496bc)
+![Logo Wiki](https://github.com/user-attachments/assets/db9ff9ae-9413-41f7-b822-e140e11336e8)
 
 # Proyecto de Prueba
-
 - **Inicio**
   - [Home]()
 - **1. Vista Lógica**
