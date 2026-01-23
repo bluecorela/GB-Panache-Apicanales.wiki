@@ -2,7 +2,7 @@
 
 # Proyecto de Prueba
 - **Inicio**
-  - [Home](bienvenidos-guía-base-para-crear-la-wiki-de-proyectos--bluecore)
+  - [Home](wiki#bienvenidos-guía-base-para-crear-la-wiki-de-proyectos--bluecore)
 - **1. Vista Lógica**
   - [Diagrama de Arquitectura Alto Nivel](Arquitectura-de-Alto-Nivel)
   - [Diagrama de Componentes](Diagrama-de-Componentes)
