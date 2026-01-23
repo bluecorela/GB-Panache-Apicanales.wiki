@@ -2,7 +2,7 @@
 
 # Proyecto de Prueba
 - **Inicio**
-  - [Home](wiki)
+  - [Home]
 - **1. Vista Lógica**
   - [Diagrama de Arquitectura Alto Nivel](Arquitectura-de-Alto-Nivel)
   - [Diagrama de Componentes](Diagrama-de-Componentes)
