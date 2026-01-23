@@ -9,7 +9,7 @@
 
 - **2. Vista de Desarrollo**
   - [Estructura de Carpetas](Estructura-de-Carpetas)
-  - [Herramientas](Herramientas)
+  - [Herramientas](Herramientas)(Herramientas-de-Desarrollo)
   - [Estándares y Convenciones](Estandares-y-Convenciones)
 
 - **3. Vista de Procesos**
